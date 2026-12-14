@@ -60,6 +60,11 @@ _copr_install () {
 main () {
     _copr_install \
         -o "--disablerepo=fedora,updates,updates-archive" \
+        "scujas/plasma-applet-appgrid" \
+        "plasma-applet-appgrid" || return
+
+    _copr_install \
+        -o "--disablerepo=fedora,updates,updates-archive" \
         "infinality/kwin-effects-better-blur-dx" \
         "kwin-effects-better-blur-dx" || return
 }
