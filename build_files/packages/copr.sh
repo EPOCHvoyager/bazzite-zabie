@@ -58,6 +58,7 @@ _copr_install () {
 }
 
 main () {
+    # Disable upstream Fedora repositories to prevent partial Plasma upgrades.
     _copr_install \
         -o "--disablerepo=fedora,updates,updates-archive" \
         "scujas/plasma-applet-appgrid" \
