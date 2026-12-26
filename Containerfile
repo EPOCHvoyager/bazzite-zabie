@@ -4,7 +4,7 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite:stable
+FROM ghcr.io/ublue-os/bazzite:testing@sha256:129cde49ef655251851bbb949cfd36f08bb529594d4938a78adf60db3b70c1be
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
