@@ -7,14 +7,9 @@ set ${CI:+-x} -euo pipefail
 REPO_ID="terra"  && readonly REPO_ID
 
 PACKAGES=( \
-    "ananicy-cpp" \
     "heroic-games-launcher" \
     "klassy" \
 )  && readonly PACKAGES
-
-UNITS=( \
-    "ananicy-cpp.service" \
-)  && readonly UNITS
 
 main () {
     echo "Installing packages from Terra…" && \
@@ -24,9 +19,6 @@ main () {
         "${REPO_ID}" \
         "${PACKAGES[@]}" \
     && echo "Successfully installed packages from Terra." || return
-
-    systemd::enable_units \
-        "${UNITS[@]}" || return
 }
 
 main
