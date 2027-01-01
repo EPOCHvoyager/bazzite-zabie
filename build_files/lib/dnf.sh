@@ -124,7 +124,7 @@ dnf::install () {
 
     assert_arguments_passed "$@" || { error 'No packages provided for dnf installation.' ; return 1 ; }
 
-    local packages ;  packages=( "$@" )  && readonly packages
+    local -a packages ;  packages=( "$@" )  && readonly packages
 
     dnf5 -y install \
         "${dnf_opts[@]}" \
